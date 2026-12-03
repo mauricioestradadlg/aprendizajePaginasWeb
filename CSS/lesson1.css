@@ -1,0 +1,43 @@
+/* Comentarios en CSS*/
+
+
+/* body de HTML*/
+body {
+    background-color: blueviolet;
+}
+
+/* titulo de HTML*/
+h1 {
+    color: rgb(255, 255, 255);
+}
+
+/* parrafos de HTML con su ID*/
+#p1 {
+    color: beige;
+}
+
+#p2 {
+    color: crimson;
+
+}
+
+#p3 {
+    color: black;
+}
+
+#p4 {
+    color: darkgoldenrod;
+}
+
+/* clases de parrafos del HTML*/
+
+
+.odd 
+{
+    color: darkgreen;
+}
+
+.even 
+{
+    color: blue;
+}

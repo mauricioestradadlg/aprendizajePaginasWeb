@@ -1,0 +1,39 @@
+/* Menus de Paginas*/
+
+/* Funcion para Boton del DIV*/
+.menu button{
+    background-color: hsl(0, 100%, 50%);
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;  /* El cursor cambiara a la manita de click*/
+    
+}
+
+/* Funcion links del DIV*/
+.menu a{
+    
+    /*(Display : block) = Sirve para posicionar los textos de los
+    links debajo del boton principal del DIV*/
+    display: block; 
+    color: black;
+    padding: 10px 15px;
+}
+
+/* Funcion para el subDIV*/
+.menu .opciones{
+    display: none; /* Los botones de los links unicamente apareceran al tener el cursor cerca del boton*/
+    position: absolute; /* (Position : absolute) = Los divs de los links seran del tamaño del boton principal*/
+    background-color:  hsl(0, 100%, 50%);
+    min-width: 100px;
+    box-shadow: 2px 2px 5px hsl(0, 0%, 0%);
+}
+
+.menu:hover .opciones{
+
+    /*(Display : block) = Funcion para que aparezcan las subcategorias al tener el cursor cerca del boton principal*/
+    display: block;
+}
+
+.menu:hover button{
+    background-color: hsl(348, 83%, 47%); /*Cambia el color del boton al tener el cursor cerca*/
+}

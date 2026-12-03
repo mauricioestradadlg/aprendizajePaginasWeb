@@ -1,0 +1,44 @@
+Retos para realizar con JS, HTML y CSS:
+
+
+Programacion Estructurada:
+
+
+1-Conversion de Divisas (XX)
+
+2-Calcular edad y peso en diferentes planetas del sistema solar (XX)
+
+3-Conversion de Enteros a Numeros Romanos (XX)
+
+4-Programa sobre en que cuadrante del plano va cierto angulo ( 0 - 360 ) (XX)
+
+5-Software para pagar Estacionamiento (XX)
+
+6-Sistema de Calificaciones (XX)
+
+7-Software para calcular costos de viaje (X)
+
+8-Calculadora de Salarios y prestaciones de ley (XX)
+
+9-Software de Calculadora (Incluyendo Raiz Cuadrada, Exponentes y Funciones Trigonometricas) (XX)
+
+10-Calculadora de Costos de Venta (X)
+
+11-Conversiones de valores (decimal, binario, octal y hexadecimal) (X)
+
+12-Software para matrices (Suma de matriz, Multiplicacion de entero por matriz e impresion de matriz) (X)
+
+
+Programacion Orientada a Objetos:
+
+13-Calculadora de Figuras Geometricas (X)
+
+14-Sistema de Empleados (Mostrar info, dar de alta, dar de baja) (X)
+
+15-Tienda de Libros (Agregar libros nuevos, calcular precio de alquiler, informacion de libros) (X)
+
+16-Tienda eCommerce (Agregar nuevo producto, Vender Producto, Reabastecer producto, Mostrar Info de productos) (X)
+
+17-Software de Banco ( Retiros, Depositos, Transferencias y Consulta de Saldo) (X)
+
+18-Minijuego (de preferencia algo similar a lo que hice en el reto final del segundo semestre)

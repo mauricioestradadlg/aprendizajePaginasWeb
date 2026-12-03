@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIOS HTML</title>
+</head>
+<body>
+
+    <!-- Funcion de formularios -->
+
+    <form>
+
+          <!-- Funcion de usuario -->
+
+        <label for ="usuario"> usuario: </label>
+        <input type = "text" id = "usuario" minlength="6" maxlength="15" placeholder = "usuario" required>
+        <br>
+        <br>
+
+          <!-- Funcion de contraseña -->
+
+        <label for = "contraseña"> contraseña: </label>
+        <input type = "password" id = "contraseña" minlength="6" maxlength="15" placeholder = "contraseña" required>
+        <br>
+        <br>
+
+          <!-- Funcion de correo -->
+
+        <label for = "correo"> correo: </label>
+        <input type = "email" id = "correo@gmail.com" placeholder = "correo" required>
+        <br>
+        <br>
+
+          <!-- Funcion de celular -->
+
+        <label for = "celular"> celular: </label>
+        <input type = "tel" id = "celular" placeholder = "012-345-6789" pattern ="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+        <br>
+        <br>
+
+          <!-- Funcion de fechas -->
+
+
+        <label for = "cumple"> Fecha de Nacimiento: </label>
+        <input type = "date" id = "cumple" placeholder = "12/12/2000"  required>
+        <br>
+        <br>
+
+          <!-- Funcion de cantidades -->
+
+        <label for = "cantidad"> Piezas solicitadas: </label>
+        <input type = "number" id = "cantidad" placeholder = "1" min="0" max ="99" value ="1" required>
+        <br>
+        <br>
+
+          <!-- Funcion de circulos -->
+
+        <label for = "Señor "> Señor  </label>
+        <input type = "radio" id = "Señor" value ="Señor" name ="title" required>
+        <label for = "Señora "> Señora  </label>
+        <input type = "radio" id = "Señora" value ="Señora" name ="title" required>
+        <br>
+        <br>
+
+          <!-- Funcion para elegir diferentes opciones -->
+
+        <label for = "pago"> Metodo de pago: </label>
+        <select id = "pago">
+            <option value = "tarjeta"> Tarjeta (Credito/Debito) </option>
+            <option value = "tarjeta"> PayPal </option>
+            <option value = "tarjeta"> Deposito </option>
+            <option value = "tarjeta"> MercadoPago </option>
+        </select>
+        <br>
+        <br>
+
+          <!-- Funcion de checkbox -->
+
+        <label for = "suscribir"> Suscribete: </label>
+        <input type ="checkbox" id = "suscribir">
+        
+        <br>
+        <br>
+
+          <!-- Funcion de comentarios -->
+
+        <label for = "comentario"> Comentarios: </label>
+        <textarea id = "comentario" rows = 5 cols = "25"></textarea>
+        
+        <br>
+        <br>
+
+          <!-- Funcion de archivos -->
+
+        <label for = "file"> Archivo: </label>
+        <input type = "file" id = "file" accept ="image/png, image/jpeg">
+        
+        <br>
+        <br>
+
+          <!-- Funcion de resetear y enviar-->
+
+        <input type = "reset">
+        <input type = "submit">
+
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,23 @@
+1. comando para instalar paquetes e iniciar proyectos de django: 
+
+- Instalar Django en la carpeta del proyecto (Consola PowerShell y NO consola de Python):
+
+python -m pipenv install django
+python -m pipenv shell
+python -m pipenv run django-admin startproject "nombre proyecto"
+
+- Instalar crear aplicacion backend (Correr en el directorio del proyecto "nombre proyecto"):
+
+python manage.py startapp "nombre aplicacion"
+
+
+- Correr el backend:
+
+python manage.py runserver
+
+
+- Acceder al panel de administrador:
+
+python manage.py createsuperuser (Te pedira usuario, correo y password)
+
+endpoint del panel: /endpoint

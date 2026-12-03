@@ -1,0 +1,19 @@
+/* Uso de CSS Modular
+
+1-Basicamente creas una carpeta dentro
+del src para el elemento de HTML que quieras
+personalizar donde ira el archivo css y luego
+lo importas al JSX del elemento que estes
+programando
+
+*/
+
+
+.boton{
+    background-color: rgb(255, 0, 255);
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+  }

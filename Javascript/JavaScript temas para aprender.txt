@@ -1,0 +1,37 @@
+JavaScript:
+
+
+-Variables (X)
+
+-Datos de Entrada y Salida (X)
+
+-Condicionales [If, Else If, Else, Switches] (X)
+
+-Ciclos (For, While) (X)
+
+-Funciones (X)
+
+-Funciones matematicas (X)
+
+-Operadores Logicos (X)
+
+-Arreglos (X)
+
+-Matrices (X)
+
+-Excepciones (X)
+
+-Clases y Objetos
+
+-Encapsulacion
+
+-Herencia
+
+-Polimorfismo
+
+-Abstraccion
+
+-Listas
+
+-ESTRUCTURA DE DATOS
+

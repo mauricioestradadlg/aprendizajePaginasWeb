@@ -1,0 +1,39 @@
+
+
+h1 {
+    font-size: 40px;
+    color: hsl(0, 0%, 0%);
+    background-color: aqua;
+    text-align: center;
+}
+
+#p1 {
+    font-size: 40px;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(0, 59%, 41%);
+    text-align: center;
+}
+
+#titulo {
+    font-size: 40px;
+    color: hsl(0, 0%, 100%);
+    background-color: rgb(4, 0, 255);
+    text-align: center;
+}
+
+#parrafo {
+    font-size: 40px;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(0, 0%, 0%);
+    text-align: center;
+}
+
+
+.variables{
+    font-size: 40px;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(294, 100%, 15%);
+    
+
+}
+

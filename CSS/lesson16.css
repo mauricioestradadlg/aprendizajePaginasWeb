@@ -1,0 +1,25 @@
+/* Secciones de Pagina de CSS */
+
+
+.paginas {
+    text-align: center; /* El texto estara en medio del body */
+}
+
+.paginas a{
+    color: black; /* Texto de color negro */
+    padding: 8px 15px;
+    display: inline-block;
+}
+
+.paginas a.activo{
+    background-color: hsl(84, 100%, 59%); /* Color del numero en la pagina */
+    font-weight: bold;
+    border-radius: 5px;
+
+}
+
+.paginas a:hover:not(.activo) {
+    background-color: hsl(219, 79%, 66%); /* Color de los botones que no estan en la clase de activos todavia */
+    border-radius: 5px;
+
+}

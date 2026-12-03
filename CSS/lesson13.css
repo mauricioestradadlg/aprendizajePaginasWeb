@@ -1,0 +1,49 @@
+/* Combinadores en CSS */
+
+
+/*
+
+  
+        combinators = explains the relationship
+                                   between listed selectors
+
+                                    = descendant
+                                > = child
+                                + = adjacent sibling
+                               ~ = general sibling
+   
+
+
+
+
+*/
+
+
+
+#c1 {
+
+    border: 5px solid red; /* Color del Border */
+}
+
+
+
+#c1 p {
+    background-color: darkgrey; /* Aqui todos los DIVS son gris por default */
+}
+
+
+
+#c1 > p {
+    background-color: rgb(255, 0, 149); /* Aqui el primer y segundo DIV seran rosas */
+}
+
+
+#c1 ~ p {
+    background-color: chocolate;  /* Aqui el tercer y cuarto DIV seran cafe */
+}
+
+
+#c1 + p {
+    background-color: rgb(255, 239, 22); /* Aqui unicamente el cuarto DIV seran amarillo */
+}
+

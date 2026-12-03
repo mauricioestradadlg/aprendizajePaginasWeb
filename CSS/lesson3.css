@@ -1,0 +1,56 @@
+/* USO DE LETRAS EN CSS */
+
+/* 
+
+Usar Google Fonts para ver los tipos
+de letra que puedo usar en CSS
+
+*/
+
+@font-face 
+{
+    
+    src: url(letras/JosefinSans-Italic-VariableFont_wght);
+    font-family: JosefinSans ;
+}
+
+
+body {
+    background-color: aquamarine;
+}
+
+
+h1 {
+    color: black;
+    font-family: 'JosefinSans', sans-serif;
+
+}
+
+#p1 
+{
+    
+    color: rgb(255, 252, 252);
+
+    /* Atributos de Letras*/
+    font-family: verdana, arial ;
+    font-size: 20px ;
+    font-weight: bold;
+    font-style: italic;
+}
+
+#p2 {
+
+    color: hsl(0, 100%, 50%);
+
+    /* Atributos de Letras*/
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px ;
+    font-weight: initial;
+    font-style: inherit;
+
+}
+
+#p3 {
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+}

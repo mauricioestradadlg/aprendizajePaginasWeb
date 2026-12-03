@@ -1,0 +1,30 @@
+/*Funcion de Overflows*/
+
+
+#d1 {
+    border: 2px solid;
+    height: 75px;
+    overflow: visible;
+}
+
+
+#d2 {
+    border: 2px solid;
+    height: 75px;
+    overflow: hidden;
+}
+
+
+#d3 {
+    border: 2px solid;
+    height: 75px;
+    overflow: clip;
+    overflow-clip-margin: 15px;
+}
+
+#d4 {
+    border: 2px solid;
+    height: 75px;
+    overflow: scroll;
+    
+}

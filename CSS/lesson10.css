@@ -1,0 +1,27 @@
+
+
+/* Largo y Ancho en CSS */
+
+
+/* DIV principal */
+.contenedor {
+    background-color: hsl(180, 100%, 50%); /* Color del Fondo */
+    height: 50vh; /* La mitad de la pagina se vera en el color asignado */
+}
+
+/* DIVs dentro de la clase Contenedor */
+.caja {
+    border: 3px solid; /* Perimetro del DIV */
+
+    height: auto; /* Altura/Largo del DIV (auto = tamaño de la pagina entera) */
+
+    width: 50%; /* Ancho del DIV (50% = tamaño 1/2 de la pagina)*/
+
+    padding: 25px; /* Funcion que separa el texto del border */
+
+    box-sizing: border-box; /* Funcion que pondra los DIVS alineados de forma horizontal */
+
+    float: right; /* Se cambian las posiciones de las cajas (caja 2 estara a la izquierda cuando deberia estar en la derecha) */
+
+    text-align: center; /* El texto esta alineado en el centro del DIV */
+}

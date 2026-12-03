@@ -1,0 +1,28 @@
+{
+  "name": "crudapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Registro e inicio de sesión con Node.js y SQL Server local",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "db:init": "node scripts/init-db.js",
+    "db:check": "node scripts/check-db.js",
+    "test": "node --test",
+    "test:sql": "node scripts/verify-sql.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0",
+    "helmet": "^8.3.0",
+    "msnodesqlv8": "^6.2.2",
+    "mssql": "^12.7.16"
+  }
+}

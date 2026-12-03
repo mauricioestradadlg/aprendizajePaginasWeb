@@ -1,0 +1,62 @@
+
+
+    body{
+        background-color: aqua;
+    }
+    
+    #span1{
+        background-color: black;
+        color: white;
+        margin-left: 500px;
+        font-size: 30px;
+        font-family: 'Poppins', sans-serif;
+    }
+    
+    #span2{
+        background-color: red;
+        color: white;
+        border-color: black;
+        text-align: center;
+        margin-left: 500px;
+        font-size: 40px;
+        font-family: 'Poppins', sans-serif;
+        border: 10px solid #000000;
+        padding: 10px;
+    }
+    
+    #span3{
+        margin-left: 500px;
+    }
+    
+    #boton1{
+        margin-left: 720px;
+        background-color: darkgreen;
+        color: white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 40px;
+        border: 10px solid #000000;
+        padding: 10px;
+    }
+    
+    #boton2{
+        margin-left: 720px;
+        width: 400px;
+        background-color: darkgreen;
+        color: white;
+        font-family: 'Poppins', sans-serif;
+        font-size: 40px;
+        border: 10px solid #000000;
+        padding: 10px;
+    }
+
+
+    @media(max-width: 1366px){
+        #span1{ margin-left: 450px;}
+        #span2{ margin-left: 300px;}
+        #boton1{ margin-left: 500px;}
+        #boton2{ margin-left: 500px;}
+    }
+    
+    
+
+

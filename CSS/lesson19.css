@@ -1,0 +1,65 @@
+/* Website Layout */
+
+/* El asterisco se usa para llamar a todos los elementos del HTML
+y configurarles una funcion en comun */
+*{
+
+    /* Esto hara que los elementos del DIV se alinean
+    horizontalmente de manera correcta*/
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+header {
+    background-color: hsl(0, 0%, 100%);
+    text-align: center;
+    padding: 25px;
+
+}
+
+
+.navegacion{
+    background-color: black;
+    height: 50px;
+
+}
+
+aside{
+    width: 20%; /* El porcentaje del width representa el espacio que toma esta parte de la pagina */
+    float: left; /* Los textos se alinearan a la izquierda */
+    padding: 10px;
+}
+
+section{
+    width: 40%; /* El porcentaje del width representa el espacio que toma esta parte de la pagina */
+    float: left; /* Los textos se alinearan a la izquierda */
+    padding: 10px;
+
+}
+
+article{
+    width: 40%; /* El porcentaje del width representa el espacio que toma esta parte de la pagina */
+    float: left; /* Los textos se alinearan a la izquierda */
+    padding: 10px;
+}
+
+footer{
+    background-color: hsl(90, 100%, 50%);
+    text-align: center;
+    padding: 25px;
+    display: block; /* El footer quedara como bloque independiente del main completamente */
+    clear: both; /* Esto hara que ya no funcione el float para arrastrar hacia la izquierda el footer*/
+}
+
+/*Funcion para que se vea la pantalla adecuada en diferentes dispositivos*/
+
+@media screen and (max-width:600px) {
+
+    /*Estos 3 elementos en especifico seran optimizados mejor para otros dispositivos*/
+    aside, section, article{
+        width: 100%;
+    }
+    
+}

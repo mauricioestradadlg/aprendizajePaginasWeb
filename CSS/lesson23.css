@@ -1,0 +1,32 @@
+/*
+
+Lesson 23 CSS (Media Query)
+
+
+Sirven para modificar elementos CSS de la 
+pagina y sean adaptables a todos los dispositivos
+*/
+
+/*Media es la funcion que se usa para adoptar
+la pagina HTML en todas las resoluciones*/
+
+@media (max-width: 600px){
+
+    /*En este caso, la condicional es que el color del body sera negro siempre y cuando
+la resolucion sea menor o igual a 600 px*/
+
+    body{
+        background-color: black;
+    }
+}
+
+@media (min-width: 601px){
+
+    /*En este caso, la condicional es que el color del body sera rojo siempre y cuando
+la resolucion sea mayor o igual a 601 px*/
+
+
+    body{
+        background-color: red;
+    }
+}

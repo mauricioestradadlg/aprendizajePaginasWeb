@@ -1,0 +1,19 @@
+Arquitectura Software Django:
+
+
+MVT (Model View Template):
+
+
+Modelo ($M$): Hace exactamente lo mismo que en MVC. 
+Maneja los datos y la base de datos.
+
+Vista ($V$): Aquí está el gran cambio. 
+La Vista en MVT actúa como el Controlador de MVC. 
+Es una función o clase que recibe la solicitud web, 
+ejecuta la lógica de negocio, interactúa con el Modelo y 
+decide qué Template usar.
+
+Template ($T$): Es el equivalente a la Vista en MVC. 
+Es un archivo de texto (generalmente HTML) que define 
+cómo se estructuran los datos visualmente, utilizando un 
+lenguaje de plantillas para rellenar los datos dinámicos.

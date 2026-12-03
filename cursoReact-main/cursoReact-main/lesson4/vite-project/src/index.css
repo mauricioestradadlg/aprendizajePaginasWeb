@@ -1,0 +1,12 @@
+/*Agregando CSS  a los props*/
+
+.student{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 5em;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+.student p{
+    margin: 0;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto 6 Paginas Web</title>
+    <link rel = "stylesheet" href = "reto6.css">
+</head>
+<body>
+
+    <header>
+       <img src ="logoTecmi.png" height= "140" width = "150"><h6> UNIVERSIDAD TECMILENIO </h6>
+    </header>
+    <hr>
+    
+
+    <main>
+        <h3> SISTEMA DE CALIFICACIONES </h3>
+        <p>Calcula tu promedio: </p>
+
+        <div>
+            <label for = "mate" id = "input">Promedio Matematicas: </label>
+            <input type = "number" id = "mate" placeholder = "0 - 100" min = "0" max = "100"><br>
+
+            <label for = "fisica" id = "input">Promedio Fisica: </label>
+            <input  type = "number" id = "fisica" placeholder = "0 - 100" min = "0" max = "100"><br>
+
+            <label for = "compu" id = "input">Promedio Computacion: </label>
+            <input  type = "number" id = "compu" placeholder = "0 - 100" min = "0" max = "100"><br>
+
+            <label for = "quimica" id = "input">Promedio Quimica: </label>
+            <input  type = "number" id = "quimica" placeholder = "0 - 100" min = "0" max = "100"><br>
+
+            <label for = "ingles" id = "input">Promedio Ingles: </label>
+            <input type = "number" id = "ingles" placeholder = "0 - 100" min = "0" max = "100"><br>
+
+            <label for = "gym" id = "input">Promedio Gym: </label>
+            <input  type = "number" id = "gym" placeholder = "0 - 100" min = "0" max = "100"><br><br>
+            <button onclick = "promedioCalificaciones()">Calcular</button>
+            
+        </div>
+        <span id = "salida">
+            <p id = "output">
+                Promedio: 
+            </p>
+        </span>
+
+        
+        
+    </main>
+
+    <script src = "reto6.js"></script>
+    
+</body>
+</html>

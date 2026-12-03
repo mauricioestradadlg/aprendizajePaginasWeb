@@ -1,0 +1,55 @@
+
+
+body{
+    background-image: url(rene.jpg);
+    background-size: cover;
+}
+
+#header{
+    margin-left: 600px;
+    background-color: beige;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#input{
+    background-color: rgb(212, 16, 16);
+    font-size: 80px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: whitesmoke;
+    
+}
+
+#angulo{
+    font-size: 73px;
+    width: 300px;
+    height: 90px
+}
+
+#div1{
+    margin-top: 40px;
+}
+
+button{
+    font-size: 50px;
+    width: 400px;
+    height: 70px
+
+}
+
+#output{
+    background-color: rgb(207, 207, 207);
+    width: 600px;
+    font-size: 40px;
+}
+
+@media(max-width: 1366px ){
+    #header{
+        font-size: 40px;
+        margin-left: 400px;
+    }
+
+    body{
+        background-size: cover;
+    }
+}

@@ -1,0 +1,103 @@
+
+
+body {
+    background-color: hsl(120, 100%, 25%);
+}
+
+header {
+    background-color: hsl(0, 0%, 0%);
+    color: hsl(0, 0%, 100%);
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+h2{
+
+    background-color: hsl(138, 100%, 76%);
+    color: hsl(0, 0%, 100%);
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    border-radius: 7px;
+    border-width: 7px;
+    border-style: solid;
+    border-color: hsl(0, 0%, 0%);
+    text-shadow: 4px 4px 4px hsl(0, 0%, 0%);
+    
+
+}
+
+
+div {
+    margin-left: 600px;
+}
+
+
+
+.divisa{
+    background-color: hsl(0, 0%, 0%);
+    color: hsl(0, 0%, 100%);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    border-color: black;
+    border-style: solid;
+    border-radius: 30px;
+    border-width: 30px;
+
+}
+
+input {
+    width: 250px;
+    height: 70px;
+    font-size: 30px;
+
+}
+
+span{
+    width: 250px;
+    height: 70px;
+    font-size: 30px;
+    background-color: white;
+
+}
+
+#divBoton{
+    
+    margin-left: 180px;
+    margin-top: 20px;
+}
+
+button {
+    width: 100px;
+    height: 50px;
+    background-color: crimson;
+    color: white;
+    border-style: solid;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+    text-shadow: 3px 3px 3px black;
+    text-align: center;
+    
+}
+
+#parrafo{
+    text-align: center;
+    background-color: white;
+    width: 310px;
+    height: 90;
+    font-size: 35px;
+    border-style: solid;
+    margin-left: 80px;
+}
+
+footer{
+    background-color: hsl(300, 100%, 27%);
+    color: hsl(0, 0%, 96%);
+    text-align: center;
+    text-shadow: 6px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+   
+}

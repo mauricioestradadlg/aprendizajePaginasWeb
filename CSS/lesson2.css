@@ -1,0 +1,69 @@
+
+/* USO DE COLORES EN CSS */
+
+
+/* 
+
+Tipos de Colores en CSS: 
+
+1- Nombres
+
+2- RGB
+
+3- Hexadecimal
+
+4- HSL
+
+
+*/
+
+
+/* Colores con nombre */
+
+body 
+{
+    background-color: darkred;
+}
+
+#p1 {
+    color: aqua;
+}
+
+#p2 {
+    color: blueviolet;
+}
+
+#p3 {
+    color: black;
+}
+
+
+#p4 {
+    color: darkmagenta;
+}
+
+/* 
+
+Buscar "Color Picker" en Google para usar los 
+siguientes tipos de colores en CSS
+
+ */
+
+/* Colores con RGB   */
+
+
+#rgb {
+    color: rgb(245, 184, 17);
+}
+
+/* Colores con Hexadecimal   */
+
+#hexa {
+    color: #1f1e1d;
+}
+
+/* Colores con HSL  */
+
+#hsl {
+    color: hsl(32, 92%, 30%);
+}

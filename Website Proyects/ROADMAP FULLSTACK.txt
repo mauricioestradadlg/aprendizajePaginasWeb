@@ -1,0 +1,21 @@
+ROADMAP FULLSTACK:
+
+
+1-Terminar retos de JavaScript
+
+2-Aprender Estructura de Datos en Java y JS
+
+3-Aprender mas sobre el DOM con JS y aplicarlo junto a 
+los conceptos de programacion
+
+4-Hacer los retos de JS en paginas junto a HTML y CSS
+
+5-Aprender sobre Bases de Datos
+
+6-Aprender SpringBoot para backend
+
+7-Aplicar BackEnd en las paginas que hice con anterioridad
+
+8-Hacer paginas desde 0 usando tanto front y back (Tiendas de Ecommerce, plataformas de servicios, etc.)
+
+9-Empezar a construir mi portafolio haciendole paginas a diferentes negocios de contactos distintos

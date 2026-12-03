@@ -1,0 +1,46 @@
+
+/* MARGENES EN CSS*/
+
+
+/* Clase principal de caja*/
+
+.caja {
+
+    /* Atributos de la clase */
+    border: 5px solid;
+    font-size: 5em;
+    width: 300px;
+    height: 300px;
+
+}
+
+/* Subclase caja 1 */
+
+#c1 {
+
+    /* atributos de subclase */
+    background-color: hsl(0, 100%, 50%);
+    margin-left: 550px; /* Aqui puse el div en el centro */
+}
+
+/*
+
+
+1- se puede personalizar el atributo margin y cuenta para todos 
+los lados del margen
+
+
+2- se puede personalizar una sola parte en especifico del margen
+(left, bottom, top o right)
+
+
+*/
+
+/* Subclase caja 2 */
+
+#c2 {
+
+    /* atributos de subclase */
+    background-color: hsl(180, 100%, 50%);
+    margin-left: auto;
+}

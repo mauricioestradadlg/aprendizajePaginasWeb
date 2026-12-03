@@ -1,0 +1,102 @@
+
+
+/* Propiedades de Display */
+
+
+#d1 {
+    background-color: hsl(271, 76%, 53%);
+
+    /* Cambia la altura y el tamaño */
+    
+    width: 100px;
+    height: 100px;
+}
+
+#s1 {
+    background-color: hsl(348, 83%, 47%);
+
+    /* NO Cambia la altura y el tamaño */
+
+
+    width: 100px;
+    height: 100px;
+}
+
+#d2 {
+    background-color: hsl(271, 76%, 53%);
+
+    /* Cambia la altura y el tamaño */
+    
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+#s2 {
+    background-color: hsl(348, 83%, 47%);
+
+    /* 
+    
+    Tambien se cambia el tamaño y altura
+    por la funcion "display = block"
+
+     */
+
+    
+
+
+    width: 100px;
+    height: 100px;
+    display: block;
+}
+
+#d3 {
+    background-color: hsl(271, 76%, 53%);
+
+    /* 
+
+    Funcion Inline = Los bloques DIV y SPAN
+    se vuelven parte del texto en el documento
+    de HTML
+
+     */
+    
+    width: 100px;
+    height: 100px;
+    display: inline;
+}
+
+#s3 {
+    background-color: hsl(348, 83%, 47%);
+
+    
+    width: 100px;
+    height: 100px;
+    display: inline;
+}
+
+
+#d4 {
+    background-color: hsl(271, 76%, 53%);
+
+    /* 
+
+    Funcion Inline-Block = Los bloques DIV y SPAN
+    se vuelven parte del texto en el documento
+    de HTML
+    
+     */
+    
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+
+#s4 {
+    background-color: hsl(348, 83%, 47%);
+
+    
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}

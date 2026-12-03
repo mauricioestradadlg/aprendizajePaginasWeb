@@ -1,0 +1,11 @@
+/*Imagenes de Fondo */
+
+
+body {
+    background-image: url(mexicocity.jpg);
+    background-size: cover;
+}
+
+h1 {
+    color: beige;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 5 JS</title>
+    <link rel = "stylesheet" href = "js3.css">
+    
+</head>
+<body>
+
+    <ul id="lista"></ul>
+
+    <script>
+    // Ciclo for para agregar elementos a una lista en HTML
+    const lista = document.getElementById('lista');
+    for (let i = 1; i <= 30; i++) {
+        const listItem = document.createElement('li');
+        listItem.textContent = `Piezas ${i}`;
+        lista.appendChild(listItem);
+    }
+    </script>
+
+    <script src = lesson5.js></script>
+
+
+  
+
+
+</body>
+</html>

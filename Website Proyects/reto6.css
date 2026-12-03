@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: hsl(120, 100%, 20%);
+}
+
+header {
+    background-color:hsl(120, 100%, 20%);
+    padding: 10px;
+
+    /*Propiedades para alinear una imagen junto un texto*/
+    display: flex; /*Los elementos de header estaran en la misma fila*/
+    align-items: center; /*Los elementos del header estaran alineados en el centro*/
+}
+
+h6{
+    font-size: 60px;
+    margin-left: 20px;
+    color: whitesmoke;
+    text-shadow: 4px 4px black;
+}
+
+
+header img {
+    margin-right: 10px;
+}
+
+header h6 {
+    margin: 0;
+}
+
+main {
+    padding: 20px;
+}
+
+h3{
+    text-align: center;
+    color: whitesmoke;
+    text-shadow: 2px 2px black;
+   
+}
+
+p{
+    text-align: center;
+    color: whitesmoke;
+    text-shadow: 2px 2px black;
+   
+}
+
+div{
+    margin-left: 600px;
+}
+
+label{
+    color: rgb(205, 230, 65);
+    text-shadow: 2px 2px black;
+}
+
+span{
+    margin-left: 500px;
+    background-color: white;
+}

@@ -1,0 +1,46 @@
+Retos a realizar en JavaScript
+
+
+Programacion Estructurada
+
+1-Conversion de Divisas 
+
+2-Calcular edad y peso en diferentes planetas del sistema solar 
+
+3-Conversion de Enteros a Numeros Romanos
+
+4-Programa sobre en que cuadrante del plano va cierto angulo ( 0 - 360 )
+
+5-Software de Banco ( Retiros, Depositos, Transferencias y Consulta de Saldo )
+
+6-Software para pagar Estacionamiento
+
+7-Calculadora de Salarios y prestaciones de ley
+
+8-Software de Calculadora (Incluyendo Raiz Cuadrada, Exponentes y Funciones Trigonometricas)
+
+9-Software para calcular costos de Gasolina en un viaje
+
+10-Sistema de Calificaciones 
+
+11-Conversiones de valores (decimal, binario, octal y hexadecimal)
+
+12-Software para matrices (Suma de matriz, Multiplicacion de entero por matriz e impresion de matriz)
+
+
+Programacion con Objetos
+
+
+13-Tienda eCommerce (Agregar nuevo producto, Vender Producto, Reabastecer producto, Mostrar Info de productos)
+
+14-Tienda de Libros (Agregar libros nuevos, calcular precio de alquiler, informacion de libros)
+
+15-Calculadora de Figuras Geometricas
+
+16-Sistema de Empleados (Mostrar info, dar de alta, dar de baja)
+
+17-Calculadora de Impuestos
+
+18- Software de Banco
+
+19-Minijuego (de preferencia algo similar a lo que hice en el reto final del segundo semestre)

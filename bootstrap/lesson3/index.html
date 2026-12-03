@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Grid</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+       [class*="col"]{
+        padding: 1rem;
+        background-color: #33b5e5;
+        border: 2px solid #fff;
+        color: #fff;
+       }
+    </style>
+</head>
+<body>
+<!-- GRID SYSTEM:  -->
+    <!--
+    Este container crea un área centrada en la página.
+
+    row:
+    - Crea una fila dentro del sistema de rejillas (Grid) de Bootstrap.
+
+    col-lg-8:
+    - En pantallas grandes ocupa 8 de las 12 columnas disponibles.
+
+    col-md-6:
+    - En pantallas medianas ocupa la mitad del ancho (6 de 12).
+
+    col-lg-4:
+    - La segunda columna ocupa 4 espacios en pantallas grandes.
+
+    Resultado:
+    - En pantallas grandes se verá una división 8/4.
+    - En pantallas medianas se verá una división 6/6.
+    -->
+    <div class="container-md border">
+        <div class="row">
+            <div class="col-lg-8 col-md-6">COL 1</div>
+            <div class="col-lg-4 col-md-6">COL 2</div>
+        </div>
+    </div>
+
+
+    <!--
+    Este ejemplo muestra cómo hacer un diseño responsive.
+
+    col-lg-4:
+    - Cada columna ocupa 4 espacios en pantallas grandes.
+    - Caben 3 columnas por fila.
+
+    col-md-6:
+    - En pantallas medianas ocupan la mitad del ancho.
+    - Caben 2 columnas por fila.
+
+    col-sm-12:
+    - En pantallas pequeñas ocupan todo el ancho.
+    - Se muestran una debajo de otra.
+
+    my-5:
+    - Agrega margen vertical arriba y abajo.
+    -->
+    <div class="container my-5">
+        <div class="row">
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 1</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 2</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 3</div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 1</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 2</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 3</div>
+
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 1</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 2</div>
+            <div class="col-lg-4 col-md-6 col-sm-12">COL 3</div>
+        </div>
+    </div>
+
+
+    <!--
+    align-items-end:
+    - Alinea todos los elementos al final de la fila de forma vertical.
+
+    style="height:500px":
+    - Se da altura a la fila para poder apreciar la alineación.
+
+    col:
+    - Bootstrap divide automáticamente el espacio disponible
+      entre todas las columnas.
+    -->
+    <div class="container border">
+        <div class="row align-items-end" style="height: 500px;">
+            <div class="col">One of three columns</div>
+            <div class="col">One of three columns</div>
+            <div class="col">One of three columns</div>
+        </div>
+    </div>
+
+
+    <!--
+    justify-content-center:
+    - Centra horizontalmente el contenido dentro de la fila.
+
+    col:
+    - Cada columna toma una parte igual del espacio disponible.
+    -->
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col">1</div>
+            <div class="col">2</div>
+        </div>
+    </div>
+
+
+    <!--
+    Ejemplo básico de distribución 8/4.
+
+    Bootstrap trabaja con 12 columnas.
+
+    col-md-8:
+    - Ocupa 8 columnas.
+
+    col-md-4:
+    - Ocupa 4 columnas.
+
+    8 + 4 = 12
+    - Se llena toda la fila.
+    -->
+    <!--
+    <div class="container-md border">
+        <div class="row">
+            <div class="col-md-8">COL 1</div>
+            <div class="col-md-4">COL 2</div>
+        </div>
+    </div>
+    -->
+
+
+    <!--
+    Ejemplo de tamaños manuales.
+
+    col-4:
+    - Ocupa 4 espacios.
+
+    col-7:
+    - Ocupa 7 espacios.
+
+    Total usado = 11 columnas.
+
+    Bootstrap deja libre el espacio restante o acomoda
+    automáticamente los elementos según sea necesario.
+    -->
+    <!--
+    <div class="container-md border">
+        <div class="row">
+            <div class="col-4">COL 1</div>
+            <div class="col-7">COL 2</div>
+            <div class="col-4">COL 3 AUTO</div>
+        </div>
+    </div>
+    -->
+
+
+    <!--
+    container-fluid:
+    - Ocupa el 100% del ancho de la pantalla.
+
+    A diferencia de container o container-md,
+    no deja márgenes laterales.
+    -->
+    <!-- <div class="container-fluid border"></div> -->
+
+
+    <!--
+    Ejemplo de columnas automáticas.
+
+    col:
+    - Bootstrap reparte el espacio disponible
+      de forma equitativa entre todas las columnas.
+
+    Como hay 4 columnas:
+    - Cada una ocupa aproximadamente 25% del ancho.
+    -->
+    <!--
+    <div class="container-md border">
+        <div class="row">
+            <div class="col">COL 1</div>
+            <div class="col">COL 2</div>
+            <div class="col">COL 3</div>
+            <div class="col">COL 4</div>
+        </div>
+
+        <div class="row">
+            <div class="col">COL 1</div>
+            <div class="col">COL 2</div>
+            <div class="col">COL 3</div>
+            <div class="col">COL 4</div>
+        </div>
+    </div>
+    -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* Funcion FLOAT en CSS*/
+
+
+body {
+    border: 3px solid hsl(16, 100%, 50%); /* Propiedades del Border alrededor del texto e imagenes*/
+    display: flow-root; /* Funcion para que las imagenes no se queden fuera del border*/
+}
+
+/* Imagen de Ronnie Coleman*/
+
+#img1 {
+    float: left; /* Se mantendra en la izquierda siempre*/
+    margin-right: 10px;
+}
+
+/* Imagen de CBUM*/
+
+#img2 {
+    float: right; /* Se mantendra en la derecha siempre*/
+    margin-left: 10px;
+}

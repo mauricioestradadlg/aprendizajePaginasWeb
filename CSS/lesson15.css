@@ -1,0 +1,42 @@
+/* PSEUDOELEMENTOS en CSS*/
+
+
+h1::first-letter{
+    font-size: 2em; /* La primer letra sera mas grande*/
+
+    font-style: italic;
+}
+
+p::first-line{
+    background-color: hsl(59, 100%, 46%); /* Todo el parrafo sera marcado*/
+
+}
+
+p::selection{
+
+    /* Al seleccionar el parrafo, el texto agarrara estas tonalidades*/
+
+    color: rgb(255, 0, 0);
+    background-color: black;
+}
+
+/* Uso de EMOJIS con HTML y CSS */
+
+
+#Frutas li::before{
+    content: "✅"; /* Esto aparecera en todos los elementos*/
+
+}
+
+#manzana::after{
+    content: "🍎";
+}
+
+#naranja::after{
+    content: "🍊";
+}
+
+
+#banana::after{
+    content: "🍌";
+}

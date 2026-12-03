@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conversion</title>
+</head>
+<body>
+    <h1>Expresión Infija a Postfija</h1>
+    <label for="infixExpression">Ingrese la expresión infija:</label>
+    <input type="text" id="infixExpression">
+    <button onclick="convertToPostfix()">Convertir</button>
+    <p id="postfixOutput"></p>
+
+    <script>
+        // Definición de la clase Nodo para la lista y pila
+        class Node {
+            constructor(data) {
+                this.data = data; // Almacena el dato del nodo
+                this.next = null; // Puntero al siguiente nodo en la lista
+            }
+        }
+
+        // Definición de la clase Lista
+        class List {
+            constructor() {
+                this.head = null; // Referencia al primer nodo de la lista
+                this.size = 0; // Tamaño actual de la lista
+            }
+
+            // Verifica si la lista está vacía
+            isEmpty() {
+                return this.head === null;
+            }
+
+            // Encuentra el dato en una posición dada de la lista
+            findDataByPosition(position) {
+                let pointer = this.head;
+                let counter = 0;
+
+                while (pointer !== null && counter < position) {
+                    pointer = pointer.next;
+                    counter++;
+                }
+
+                return pointer !== null ? pointer.data : null;
+            }
+
+            // Inserta un dato al final de la lista
+            insert(data) {
+                const nodeToInsert = new Node(data);
+
+                if (this.head === null)
+                    this.head = nodeToInsert;
+                else {
+                    let temp = this.head;
+                    while (temp.next !== null)
+                        temp = temp.next;
+                    temp.next = nodeToInsert;
+                }
+                this.size++;
+            }
+
+            // Obtiene el tamaño actual de la lista
+            getSize() {
+                return this.size;
+            }
+
+            // Elimina el último elemento de la lista
+            removeLastPosition() {
+                if (this.head !== null) {
+                    if (this.head.next === null) {
+                        this.head = null;
+                        this.size--;
+                    } else {
+                        let pointer = this.head;
+                        while (pointer.next.next !== null) {
+                            pointer = pointer.next;
+                        }
+                        pointer.next = null;
+                        this.size--;
+                    }
+                }
+            }
+        }
+
+        // Definición de la clase Pila
+        class Stack {
+            constructor() {
+                this.list = new List(); // Lista interna para almacenar los elementos de la pila
+            }
+
+            // Verifica si la pila está vacía
+            isEmpty() {
+                return this.list.isEmpty();
+            }
+
+            // Agrega un elemento a la pila (al principio de la lista)
+            push(data) {
+                this.list.insert(data);
+            }
+
+            // Elimina y devuelve el elemento superior de la pila
+            pop() {
+                if (this.isEmpty()) {
+                    throw new Error("Stack is empty. Cannot pop.");
+                }
+                const data = this.list.findDataByPosition(this.list.getSize() - 1);
+                this.list.removeLastPosition();
+                return data;
+            }
+
+            // Retorna el elemento superior de la pila sin eliminarlo
+            peek() {
+                if (this.isEmpty()) {
+                    throw new Error("Stack is empty. Cannot peek.");
+                }
+                return this.list.findDataByPosition(this.list.getSize() - 1);
+            }
+
+            // Retorna el tamaño de la pila
+            size() {
+                return this.list.getSize();
+            }
+        }
+
+        // Objeto para manejar operadores matemáticos
+        const Operators = {
+            // Verifica si un carácter es un operador matemático
+            isOperator: (c) => c === '+' || c === '-' || c === '*' || c === '/',
+            // Determina la prioridad de un operador
+            precedence: (c) => {
+                switch (c) {
+                    case '+':
+                    case '-':
+                        return 1; // Prioridad más baja
+                    case '*':
+                    case '/':
+                        return 2; // Prioridad más alta
+                    default:
+                        return -1; // Indica que el carácter no es un operador
+                }
+            }
+        };
+
+        // Función para convertir una expresión infija a postfija
+        function convertToPostfix() {
+            const infixExpression = document.getElementById("infixExpression").value;
+            const postfixOutput = document.getElementById("postfixOutput");
+
+            const postfixExpression = [];
+            const stack = new Stack(); // Crea una nueva pila
+
+            // Recorre cada carácter en la expresión infija
+            for (let i = 0; i < infixExpression.length; i++) {
+                const c = infixExpression.charAt(i);
+
+                // Si es un número (incluyendo números de varios dígitos)
+                if (!isNaN(c)) {
+                    postfixExpression.push(c); // Agrega el número a la expresión postfija
+                    // Verifica si el siguiente carácter es parte del número
+                    while (i + 1 < infixExpression.length && !isNaN(infixExpression.charAt(i + 1))) {
+                        postfixExpression.push(infixExpression.charAt(++i));
+                    }
+                    postfixExpression.push(" "); // Agrega espacio para separar números
+                } else if (c === '(') {
+                    stack.push(c);
+                } else if (c === ')') {
+                    while (!stack.isEmpty() && stack.peek() !== '(') {
+                        postfixExpression.push(stack.pop());
+                    }
+                    stack.pop(); // Elimina el '(' de la pila
+                } else if (Operators.isOperator(c)) {
+                    while (!stack.isEmpty() && Operators.precedence(stack.peek()) >= Operators.precedence(c)) {
+                        postfixExpression.push(stack.pop());
+                    }
+                    stack.push(c);
+                }
+            }
+
+            while (!stack.isEmpty()) {
+                if (stack.peek() === '(') {
+                    console.error("Expresión incorrecta: paréntesis no coinciden.");
+                    return; // Expresión inválida si hay un '(' restante en la pila
+                }
+                postfixExpression.push(stack.pop());
+            }
+
+            postfixOutput.textContent = postfixExpression.join(""); // Muestra la expresión postfija en la página
+        }
+    </script>
+</body>
+</html>
+

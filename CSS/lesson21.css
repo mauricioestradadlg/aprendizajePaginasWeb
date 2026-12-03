@@ -1,0 +1,133 @@
+/*Flexbox en CSS*/
+
+
+/*Configuracion genereal de los contenedores*/
+
+
+.contenedor{
+    display: flex; /*Los divs estaran alineados de forma horizontal en ves de vertical tipo columna*/
+
+    flex-direction: row; /*Se quedara igual la posicion de los divs*/
+
+    justify-content: flex-end; /*Estaran posicionados los elementos del lado derecho de la pagina*/
+}
+
+.contenedor2{
+    display: flex; /*Los divs estaran alineados de forma horizontal en ves de vertical tipo columna*/
+
+    flex-direction: row-reverse; /*Los divs seran posicionados del ultimo al primer elemento creado*/
+
+    justify-content: flex-end; /* Si la direccion fuera row, con el flex end los elementos de posicionarian en la derecha en vez de la izquierda*/
+}
+
+.contenedor3{
+    display: flex; 
+
+    flex-direction: column; /*Los elementos estaran posicionados de manera vertical en vez de horizontal*/
+    
+}
+
+.contenedor4{
+    display: flex;
+    flex-direction: column-reverse; /*Seguira siendo una columna pero ahora los elementos estan al reves*/
+}
+
+.contenedor5{
+    display: flex;
+    flex-direction: row;
+    justify-content: center; /*Los elementos estaran alineados en el centro de la pagina (No aplica para columnas)*/
+}
+
+
+/*Configuracion general de las cajas*/
+.caja{
+    width: 150px;
+    height: 150px;
+    font-size: 8em; /*Tamaño de la letra*/
+    text-align: center; /*Esto hara que las letras de las cajas se alinien en medio*/
+    border-radius: 15px;
+
+}
+
+
+
+/*Cajas Contenedor 1*/
+
+#caja1{
+    background-color: red;
+}
+
+#caja2{
+    background-color: blue;
+}
+
+#caja3{
+    background-color: yellow;
+}
+
+#caja4{
+    background-color: green;
+}
+
+
+
+
+/*Cajas Contenedor 2*/
+
+#caja5{
+    background-color: red;
+}
+
+#caja6{
+    background-color: blue;
+}
+
+#caja7{
+    background-color: yellow;
+}
+
+#caja8{
+    background-color: green;
+}
+
+
+
+
+/*Cajas Contenedor 3*/
+
+#caja9{
+    background-color: red;
+}
+
+#caja10{
+    background-color: blue;
+}
+
+#caja11{
+    background-color: yellow;
+}
+
+#caja12{
+    background-color: green;
+}
+
+
+
+
+/*Cajas Contenedor 4*/
+
+#caja13{
+    background-color: red;
+}
+
+#caja14{
+    background-color: blue;
+}
+
+#caja15{
+    background-color: yellow;
+}
+
+#caja16{
+    background-color: green;
+}

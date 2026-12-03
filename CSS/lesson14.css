@@ -1,0 +1,71 @@
+/* PSEUDOCLASES en CSS*/
+
+
+/* Color por default del link*/
+a:link {
+    color: hsl(300, 100%, 27%);
+}
+
+/* Si cambiara a esta tonalidad si el cursor esta pegado al link*/
+a:hover{
+    color: hsl(271, 61%, 75%);
+    font-size: 1.5em; /* Esta funcion es para hacer la letra mas grande cuando esta cerca el cursor del link*/
+}
+
+/* Se activara este color cuando se haya hecho click*/
+a:active{
+    color: hsl(300, 100%, 50%);
+    font-size: 1.5em;
+}
+
+/* Se cambiara a este color cuando ya se haya visitado el link*/
+a:visited {
+    color: hsl(51, 100%, 50%);
+}
+
+
+.li1:hover {
+    background-color: hsl(348, 83%, 47%); /* Cada vez que el cursor este cerca de la lista, se activara este color en los textos*/
+}
+
+.li1:not(:hover){
+    background-color: hsl(351, 100%, 86%); /* Este color estara por default siempre y cuando no pase el cursor cerca de la lista*/
+}
+
+
+
+.li2:nth-child(odd) {
+    color: white;
+    background-color: hsl(239, 100%, 34%); /* Los numeros impares tendran este color de fondo*/
+}
+
+.li2:nth-child(even) {
+    color: white;
+    background-color: hsl(180, 100%, 13%); /* Los numeros pares tendran este color de fondo*/
+}
+
+.li2:nth-child(5) {
+    color: white;
+    background-color: hsl(0, 100%, 50%); /* Unicamente el 5 tendra este color de fondo*/
+}
+
+
+.li3:nth-child(3n) {
+    color: white;
+    background-color: chartreuse; /* Unicamente los multiplos de 3 tendran este color de fondo*/
+}
+
+.li3:nth-child(4n + 1){
+
+    color: white;
+    background-color: rgb(255, 166, 0); /* Cada 4 numeros empezando del 1 tendra este color de fondo*/
+
+}
+
+/* Parrafo del DIV personalizado*/
+#gestos p{
+    color: white;
+    background-color: firebrick;
+    padding: 10px;
+    display: block;
+}

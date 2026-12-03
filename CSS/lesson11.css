@@ -1,0 +1,50 @@
+/* Posiciones en CSS */
+
+
+#box1 {
+    width: 200px; /* Ancho de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    height: 200px; /* Altura de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    background-color: hsl(271, 76%, 53%);
+    position: relative; /* Posicion del DIV por default (top-left) */
+}
+
+
+#box2 {
+
+    width: 200px; /* Ancho de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    height: 200px; /* Altura de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    background-color: hsl(313, 100%, 50%);
+    position: relative; /* Posicion del DIV por default (top-left) */
+    top: 100px; /* Entre mas pixeles, mas alejado estara del top*/
+    left: 100px; /* Entre mas pixeles, mas alejado estara de la izquierda*/
+   
+
+}
+
+#box3 {
+
+    width: 200px; /* Ancho de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    height: 200px; /* Altura de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    background-color: hsl(0, 100%, 50%);
+    position: fixed; /* Al scrollear, el div se ira para abajo y tapara los textos */
+    top: 100px; /* Entre mas pixeles, mas alejado estara del top*/
+    right: 0px;
+
+
+}
+
+
+#box4 {
+
+    width: 100px; /* Ancho de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    height: 100px; /* Ancho de DIV (Entre mas pixeles, mas pequeño el DIV) */
+    background-color: hsl(305, 67%, 74%);
+    position: absolute; /* Funcion del DIV cuando esta dentro de otro DIV */
+
+    /* Esta posicionado en medio del DIV principal con estos atributos */
+    top: 50px; 
+    left: 50px;
+   
+
+}
+

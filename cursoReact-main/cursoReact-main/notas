@@ -1,0 +1,22 @@
+Como descargar React:
+
+1- Escribir en terminal lo siguiente: npm create vite@latest
+
+2-Elegir un nombre para el proyecto
+
+3-Elegir opcion de React y JavaScript
+
+4-Escribir los siguientes comandos:
+
+  cd vite-project
+  npm install
+  npm run dev
+
+
+Para iniciar el servidor de React otra vez: 
+
+Escribir en terminal lo siguiente:
+
+1- cd <nombre proyecto>
+
+2-npm run dev

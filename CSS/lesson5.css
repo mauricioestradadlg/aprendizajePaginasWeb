@@ -1,0 +1,51 @@
+/*
+
+Como usar sombras de CSS
+para textos en HTML
+
+*/
+
+/* 1- El primer numero es para la sombra horizontal 
+   2- El segundo numero es para la sombra vertical
+
+*/
+
+#hh1 {
+    text-shadow: 1px 1px;
+}
+
+/* El tercer numero es para el blur*/
+
+#hh3 {
+    text-shadow: 3px 3px 5px;
+}
+
+/* Se puede personalizar el color de la sombra*/
+
+#hh4 {
+    text-shadow: 3px 3px 5px hsl(0, 100%, 50%);
+}
+
+/*
+   
+1- Se pueden agregar 2 colores en la sombra
+
+2- Del segundo color, en el primer y segundo numero
+necesitas convertirlos en negativo para que se vea
+bien como se espera 
+
+*/
+
+#hh5 {
+    text-shadow: 3px 3px 5px hsl(0, 100%, 50%), -3px -3px 5px hsl(212, 80%, 57%);
+}
+
+
+/*DIV personalizado en CSS*/
+
+#d1 {
+    width: 100px;
+    height: 100px;
+    background-color: hsl(84, 100%, 59%);
+    box-shadow: 3px 3px 5px;
+}

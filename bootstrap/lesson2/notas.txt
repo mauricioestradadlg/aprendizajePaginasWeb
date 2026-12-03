@@ -1,0 +1,4 @@
+Instalar bootstrap mediante NODE JS:
+
+npm init -> darle enter a todo
+npm install bootstrap

@@ -1,0 +1,22 @@
+/*Galeria de imagenes interactivas CSS*/
+
+
+.galeria{
+    display: inline-block;
+    border: 1px solid hsl(0, 0%, 0%);
+    margin: 5px;
+}
+
+.galeria .description{
+    padding: 10px;
+    text-align: center;
+}
+
+.galeria:hover{
+    border: 1px solid hsl(0, 0%, 0%);
+}
+
+.galeria img{
+    width: 100%;
+    height: auto;
+}

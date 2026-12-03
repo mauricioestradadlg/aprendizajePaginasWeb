@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto 5 Paginas web</title>
+    <link rel = "stylesheet" href = "reto5(V2).css">
+</head>
+<body>
+    
+    <header>
+        <span id ="span1">SOFTWARE DE ESTACIONAMIENTO</span>
+    </header>
+    <hr>
+    <br id = "espacio">
+    <br id = "espacio">
+    
+    <main>
+        <h5><span id = "span2">CUANTO TIEMPO TE QUEDARAS: </span></h5>
+        <br id = "espacio">
+        <br id = "espacio">
+        <button id = "boton1" class = "botones" onclick = "costoEstacionamiento(15)">15 min o menos</button>
+        <br>
+        <br>
+        <button id = "boton2" class = "botones" onclick = "costoEstacionamiento(30)">Hasta 30 min</button>
+        <br >
+        <br>
+        <button id = "boton3" class = "botones" onclick = "costoEstacionamiento(45)">Hasta 45 min</button>
+        <br >
+        <br>
+        <button id = "boton4" class = "botones" onclick = "costoEstacionamiento(60)">Hasta 1 hora</button>
+        <br>
+        <br>
+        <button id = "boton5" class = "botones" onclick = "costoEstacionamiento(120)">Hasta 2 horas</button>
+        <br >
+        <br>
+        <button id = "boton6" class = "botones" onclick = "costoEstacionamiento(180)">Hasta 3 horas o mas</button>
+
+        <br id = "espacio">
+        <br id = "espacio">
+        <br>
+        <br>
+
+        <div>
+            <p> COSTO TOTAL ESTACIONAMIENTO <span id="costo">0.00</span> </p>
+        </div>
+
+        <br>
+        <br>
+
+        <a href ="reto5.html"><button id = "botonMenu"class = "botones">REGRESAR AL MENU PRINCIPAL</button></a>
+    </main>
+
+    <script src = "reto5.js"></script>
+    
+</body>
+</html>
